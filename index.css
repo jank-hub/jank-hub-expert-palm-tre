@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#003366;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    position:sticky;
+    top:0;
+}
+
+header h1{
+    font-size:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+.hero{
+
+    height:90vh;
+
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.contenido h2{
+
+    font-size:55px;
+    margin-bottom:20px;
+
+}
+
+.contenido p{
+
+    font-size:22px;
+    margin-bottom:30px;
+
+}
+
+.boton{
+
+    background:#FFD700;
+    color:#000;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+.boton:hover{
+
+    background:white;
+
+}
+
+.contenedor{
+
+    width:90%;
+    margin:auto;
+    padding:70px 0;
+
+}
+
+.contenedor h2{
+
+    text-align:center;
+    color:#003366;
+    margin-bottom:30px;
+    font-size:40px;
+
+}
+
+.contenedor p{
+
+    text-align:center;
+    line-height:30px;
+    font-size:20px;
+
+}
+
+.gris{
+
+    background:#e9ecef;
+
+}
+
+.tarjetas{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+.tarjeta{
+
+    width:280px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.tarjeta:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.tarjeta h3{
+
+    color:#003366;
+    margin-bottom:15px;
+
+}
+
+footer{
+
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:30px;
+
+}
